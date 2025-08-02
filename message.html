@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>You’re Special 💜</title>
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .typewriter {
+      width: 100%;
+      max-width: 600px;
+      margin: auto;
+      text-align: left;
+      font-size: 1.1em;
+      animation: none;
+      border-right: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Dear Anne 🌹</h1>
+    <div id="message" class="typewriter"></div>
+  </div>
+
+  <script>
+    const text = `🌸 You brighten every space you walk into.
+
+🌸 Your smile is the softest magic I know.
+
+🌸 Your presence makes everything better.
+
+🌸 You're not just pretty — you're powerful, kind, and deeply loved.
+
+🌸 I feel lucky just talking to you.
+
+🌸 And…
+
+Hey Anne, I've never been this close and free to anyone — even my parents.
+So I hope you'll never hurt me and leave me.
+I'll always care for you.
+And remember — I'm always beside you.
+You're safe with me.
+
+— Created by
+   pgl Naruto (Nafi)`;
+
+    let i = 0;
+    function typeWriter() {
+      if (i < text.length) {
+        document.getElementById("message").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, 40);
+      }
+    }
+
+    window.onload = typeWriter;
+  </script>
+</body>
+</html>

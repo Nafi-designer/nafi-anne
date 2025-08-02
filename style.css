@@ -1,0 +1,75 @@
+body {
+  background: linear-gradient(to bottom, #d3a4f3, #fbeeff);
+  font-family: 'Segoe UI', sans-serif;
+  color: #4c0069;
+  text-align: center;
+  padding: 50px;
+  margin: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: auto;
+  background: #ffffffc0;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+p {
+  font-size: 1.2em;
+  margin: 15px 0;
+  line-height: 1.6;
+}
+
+button {
+  margin-top: 30px;
+  padding: 12px 25px;
+  background-color: #b564f9;
+  color: white;
+  font-size: 1em;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #993be0;
+}
+
+.shine {
+  font-weight: bold;
+  color: #7d1da5;
+}
+
+.highlight {
+  background-color: #e4c6ff;
+  padding: 10px;
+  border-radius: 12px;
+}
+
+
+.typewriter {
+  font-size: 1.2em;
+  white-space: pre-wrap;
+  overflow: hidden;
+  border-right: 3px solid #7d1da5;
+  width: 0;
+  animation: typing 4s steps(40, end) forwards, blink 0.75s step-end infinite;
+  margin-top: 30px;
+}
+
+@keyframes typing {
+  from { width: 0; }
+  to { width: 100%; }
+}
+
+@keyframes blink {
+  50% { border-color: transparent; }
+}
